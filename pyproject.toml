@@ -1,0 +1,19 @@
+[project]
+name = "rl-text2sql-slm"
+version = "0.1.0"
+description = "Self-correcting Text-to-SQL on Qwen2.5-Coder-1.5B using GRPO, QLoRA, and SQLite execution feedback"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+    "peft",
+    "trl",
+    "bitsandbytes",
+    "accelerate",
+    "datasets",
+    "pyyaml",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
