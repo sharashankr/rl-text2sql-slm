@@ -7,11 +7,12 @@ dependencies = [
     "torch",
     "transformers",
     "peft",
-    "trl",
+    "trl==0.29.0",
     "bitsandbytes",
     "accelerate",
     "datasets",
     "pyyaml",
+    "sqlparse",
     "pytest",
 ]
 
